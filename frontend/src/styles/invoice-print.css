@@ -1,0 +1,51 @@
+/* Global Invoice Print Stylesheet */
+/* To be imported in global.css or main.jsx */
+
+@media print {
+  /* Hide navbar, sidebar, and other UI chrome */
+  header,
+  nav,
+  .sidebar,
+  .navbar,
+  footer,
+  .print-hide {
+    display: none !important;
+  }
+
+  /* Full width and height for printing */
+  body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  main,
+  .main-content {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Let invoice-specific print styles handle colors */
+
+  /* Links should be underlined in print */
+  a[href]:after {
+    content: " (" attr(href) ")";
+    display: none;
+  }
+
+  /* Page margins */
+  @page {
+    margin: 1cm;
+  }
+
+  /* Prevent blank pages */
+  body,
+  html {
+    height: initial;
+    border: initial;
+    overflow: initial;
+  }
+}

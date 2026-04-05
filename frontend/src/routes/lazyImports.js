@@ -1,0 +1,25 @@
+import { lazy } from 'react';
+
+export const Layout = lazy(() => import('../components/layout/Layout'));
+export const Dashboard = lazy(() => import('../pages/DashboardPage'));
+export const Login = lazy(() => import('../pages/LoginPage'));
+export const Register = lazy(() => import('../pages/RegisterPage'));
+export const ProductList = lazy(() => import('../pages/products/ProductListPage'));
+export const ProductCreate = lazy(() => import('../pages/products/ProductCreatePage'));
+export const ProductDetail = lazy(() => import('../pages/products/ProductDetailPage'));
+export const ProductEdit = lazy(() => import('../pages/products/ProductEditPage'));
+export const StockManagement = lazy(() => import('../components/stock/StockManagement'));
+export const CategoryList = lazy(() => import('../pages/categories/CategoryListPage'));
+export const CategoryCreate = lazy(() => import('../pages/categories/CategoryCreatePage'));
+export const CategoryEdit = lazy(() => import('../pages/categories/CategoryEditPage'));
+export const WarehouseList = lazy(() => import('../pages/warehouses/WarehouseListPage'));
+export const InventoryReport = lazy(() => import('../pages/reports/InventoryReportPage'));
+export const UserList = lazy(() => import('../pages/users/UserListPage'));
+export const UserCreate = lazy(() => import('../pages/users/UserCreatePage'));
+export const UserEdit = lazy(() => import('../pages/users/UserEditPage'));
+export const SupplierList = lazy(() => import('../pages/suppliers/SupplierListPage'));
+export const CustomerList = lazy(() => import('../components/customers/CustomerList'));
+export const OrderList = lazy(() => import('../components/orders/OrderList'));
+export const OrderCreate = lazy(() => import('../components/orders/OrderForm'));
+export const OrderDetails = lazy(() => import('../components/orders/OrderDetails'));
+export const ProfilePage = lazy(() => import('../pages/ProfilePage'));

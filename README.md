@@ -1,0 +1,7 @@
+- Backend Server : Still running on http://127.0.0.1:8000 .
+- Database : Connection verified and working.
+- Credentials : You can now log in using:
+- Email : admin@example.com // admin
+- Email : pongzz@staff.com // staff
+- Email : roxxzz@stocker.com // stocker
+- Password : password
