@@ -8,7 +8,7 @@ logs
 *.log
 npm-debug.log*
 .DEVELOPER_REFERENCE.md
-README.md
+.CREDENTIALS.md
 
 # Node modules
 node_modules/
